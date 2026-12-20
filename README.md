@@ -23,7 +23,7 @@
 ## 🛠️ Languages and Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,html,css,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=python,html,css,git,github,vscode" />
 </p>
 
 ---
